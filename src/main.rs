@@ -6,6 +6,7 @@ use crate::dungeon_generator::Tile;
 
 const TILE_SIZE: f32 = 20.0;
 
+// Create main application
 fn main() {
     App::new()
         .add_systems(Startup, setup)
@@ -13,6 +14,7 @@ fn main() {
         .run();
 }
 
+// Setup main map and render dungeon
 fn setup(
     mut commands: Commands,
     mut meshes: ResMut<Assets<Mesh>>,
