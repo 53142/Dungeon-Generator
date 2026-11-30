@@ -1,3 +1,14 @@
 # Dungeon-Generator
 A simple application that procedurally generates a dungeon.
-The application randomly generates rooms an connects them together based on starting constants.
+
+Given set constants for the number of rooms and area of the rooms, the program randomly generates rooms in a dungeon.
+
+## Running
+If you are on a Windows device, this program can be run by navigating to the releases tab in Github and downloading the windows executable for the latest release.
+If you are using a different operating system, you maybe able to run this application by cloning the repo and manually compiling the code with `cargo run` in the root directory.
+
+## The Algorithm
+The dungeon generator first starts by creating an empty dungeon set to a configurable size.
+Next, the individual rooms in the dungeon are randomly placed by first randomly selecting dimensions for the room so that the room is between a minimum and maximum area. Then the coordinates for the room are chosen randomly. The program then ensures that the room to place is not too close to an existing room. If the room is too close, than new coordinates are chosen. If the room is able to be placed, then it is placed and the process repeats until enough rooms are placed or the program fails to place a room too many times.
+
+![Program Run Result](image.png)
